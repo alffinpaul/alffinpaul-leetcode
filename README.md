@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0169-majority-element) |
 | [0942-di-string-match](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0942-di-string-match) |
 | [1528-shuffle-string](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/1528-shuffle-string) |
 | [1929-concatenation-of-array](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/1929-concatenation-of-array) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0191-number-of-1-bits) |
 ## Two Pointers
 |  |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
@@ -115,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [2716-minimize-string-length](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/2716-minimize-string-length) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -153,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
