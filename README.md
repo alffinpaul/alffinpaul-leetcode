@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0067-add-binary) |
 | [1952-three-divisors](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/1952-three-divisors) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/alffinpaul/alffinpaul-leetcode/tree/master/0387-first-unique-character-in-a-string) |
